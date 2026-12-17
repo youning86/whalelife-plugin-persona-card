@@ -1,0 +1,6 @@
+id: persona-card
+name: 人设卡
+description: 用一张 PNG 角色卡（SillyTavern CCv2/CCv3 兼容）导出或导新人设；默认只包含名称、提示词与头像，不带本地模型或权限信息。
+version: 0.2.0
+apiVersion: 1.x
+depends: [web, personas]

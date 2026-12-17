@@ -1,0 +1,19 @@
+{
+  "name": "whalelife-plugin-persona-card",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "WhaleLife 插件：人设卡（PNG，SillyTavern 角色卡兼容）导出与导入",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.0"
+  }
+}
